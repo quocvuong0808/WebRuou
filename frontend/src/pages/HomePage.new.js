@@ -64,7 +64,10 @@ export default function HomePage() {
     return (
       <div className="homepage-products-grid">
         {products.map(product => (
-          <ProductCard key={product._id} product={product} />
+          <ProductCard 
+            key={product.product_id || product.id || product._id || Math.random()} 
+            product={product} 
+          />
         ))}
       </div>
     );
